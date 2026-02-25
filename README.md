@@ -1,6 +1,6 @@
-#HistoriographRAG – History Teaching Assistant
+# HistoriographRAG – History Teaching Assistant
 
-1. Project Overview
+## 1. Project Overview
 
 HistoriographRAG is a simple AI-powered history assistant designed as a college-level project. It can answer questions about Indian history, such as colonial policies, tribal movements, revenue systems, and the 1857 rebellion.
 
@@ -10,7 +10,7 @@ This project demonstrates the concept of Retrieval-Augmented Generation (RAG) in
 
 
 
-2. Features
+## 2. Features
 
 Answers student questions about Indian history.
 
@@ -22,39 +22,39 @@ Fully implemented with Python, FastAPI, and a static HTML front-end.
 
 
 
-3. How It Works (Simplified)
+## 3. How It Works (Simplified)
 
-1>Data Storage
+### 1>Data Storage
 
 Historical topics are stored in a JSON file (history_data.json) with sections, topics, key points, and examples.
 
-2>Embedding Generation
+### 2>Embedding Generation
 
 Each topic is converted into a vector representation using a lightweight embedding model.
 
 These vectors are stored in a Pinecone vector database for fast retrieval.
 
-3>Question Processing
+### 3>Question Processing
 
 When a user asks a question, the system converts the question into a vector and finds the closest topics in the database.
 
-4>Answer Generation
+### 4>Answer Generation
 
 The AI model generates a short explanation using only the retrieved context.
 
 Responses are kept concise (under 60 words) and student-friendly.
 
-5>Suggested Questions
+### 5>Suggested Questions
 
 The system also recommends related questions to help students explore topics further.
 
 
 
-4.System Architecture
+## 4.System Architecture
 
 User → Frontend (HTML/JS) → FastAPI Backend → RAG Pipeline → Pinecone Vector Database → AI Model
 
-Components:-
+### Components:-
 >Frontend: HTML and JavaScript for user interaction.
 
 >Backend: Python + FastAPI handles queries and retrieval.
@@ -65,7 +65,7 @@ Components:-
 
 
 
-5. Tools & Technologies
+## 5. Tools & Technologies
 
 >Python – main programming language.
 
@@ -81,7 +81,7 @@ Components:-
 
 
 
-6.Folder Structure
+## 6.Folder Structure
 
 .
 ├── main.py               # Backend and API
@@ -95,7 +95,7 @@ Components:-
 
 
 
-7.Limitation
+## 7.Limitation
 The project only covers Indian history topics stored in the JSON file.
 
 The AI cannot answer questions outside its knowledge base.
@@ -106,28 +106,28 @@ Suggested questions are generated with a simple heuristic and not dynamically le
 
 
 
-8.Installation ans Setup
- 1>Clone the project:
+## 8.Installation ans Setup
+ ### 1>Clone the project:
    git clone <your-repo-link>
    cd historiographrag
 
- 2>Create Virtual Environment:
+ ### 2>Create Virtual Environment:
    python -m venv venv
    source venv/bin/activate
 
- 3>Install Dependencies and Setup .env file:
+ ### 3>Install Dependencies and Setup .env file:
    pip install -r requirements.txt
 
    PINECONE_API_KEY=your_pinecone_api_key
    GROQ_API_KEY=your_groq_api_key
 
- 4>Build the vector index:
+ ### 4>Build the vector index:
    python ingest.py
 
- 5>Run the Backend:
+ ### 5>Run the Backend:
    uvicorn main:app --reload
 
- 6>Run the Frontend:
+ ### 6>Run the Frontend:
    Open index.html in your browser and start asking history questions!
 
    
