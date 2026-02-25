@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-dotenv
+pinecone
+langchain
+langchain-core
+langchain-pinecone
+langchain-huggingface
+langchain-groq
+sentence-transformers
+pydantic
